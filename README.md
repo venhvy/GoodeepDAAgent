@@ -1,7 +1,7 @@
-# T5Qwen 智能查询系统
+# 格物·问数 (GoodeepDAAgent)
 
 ## 🎯 项目概述
-基于 Vue3 + Vite + Ant Design Pro 的自然语言转SQL查询系统
+基于 Vue3 + Vite + Ant Design Vue 的自然语言转SQL智能查询系统
 
 ## 🚀 快速启动
 
