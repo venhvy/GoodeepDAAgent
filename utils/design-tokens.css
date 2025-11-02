@@ -1,0 +1,240 @@
+/**
+ * T5Qwen 设计系统 - Design Tokens
+ * 统一的设计变量，支持主题切换
+ */
+
+:root {
+  /* ==================== 颜色系统 ==================== */
+  
+  /* 主色 */
+  --color-primary: #1890ff;
+  --color-primary-hover: #40a9ff;
+  --color-primary-active: #096dd9;
+  --color-primary-light: #e6f7ff;
+  
+  /* 成功色 */
+  --color-success: #52c41a;
+  --color-success-hover: #73d13d;
+  --color-success-active: #389e0d;
+  --color-success-light: #f6ffed;
+  
+  /* 警告色 */
+  --color-warning: #faad14;
+  --color-warning-hover: #ffc53d;
+  --color-warning-active: #d48806;
+  --color-warning-light: #fffbe6;
+  
+  /* 错误色 */
+  --color-error: #f5222d;
+  --color-error-hover: #ff4d4f;
+  --color-error-active: #cf1322;
+  --color-error-light: #fff1f0;
+  
+  /* 信息色 */
+  --color-info: #1890ff;
+  --color-info-hover: #40a9ff;
+  --color-info-active: #096dd9;
+  --color-info-light: #e6f7ff;
+  
+  /* 中性色 */
+  --color-text-primary: #262626;
+  --color-text-secondary: #595959;
+  --color-text-tertiary: #8c8c8c;
+  --color-text-disabled: #bfbfbf;
+  
+  --color-border-base: #d9d9d9;
+  --color-border-light: #e8e8e8;
+  --color-border-lighter: #f0f0f0;
+  
+  --color-bg-base: #ffffff;
+  --color-bg-light: #fafafa;
+  --color-bg-lighter: #f5f5f5;
+  --color-bg-container: #f0f2f5;
+  
+  /* ==================== 间距系统 ==================== */
+  /* 基于 4px 网格系统 */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-base: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 48px;
+  
+  /* ==================== 字体系统 ==================== */
+  
+  /* 字号 */
+  --font-size-xs: 12px;
+  --font-size-sm: 13px;
+  --font-size-base: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-xxl: 20px;
+  --font-size-xxxl: 24px;
+  
+  /* 行高 */
+  --line-height-tight: 1.2;
+  --line-height-base: 1.5;
+  --line-height-relaxed: 1.6;
+  --line-height-loose: 2;
+  
+  /* 字重 */
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  
+  /* 字体族 */
+  --font-family-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-family-code: 'JetBrains Mono', 'Monaco', 'Menlo', 'Courier New', monospace;
+  
+  /* ==================== 圆角系统 ==================== */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-base: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-circle: 50%;
+  
+  /* ==================== 阴影系统 ==================== */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.03);
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.06);
+  --shadow-base: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.15);
+  --shadow-xl: 0 12px 24px rgba(0, 0, 0, 0.18);
+  
+  /* ==================== 动画系统 ==================== */
+  --duration-fast: 0.1s;
+  --duration-base: 0.2s;
+  --duration-slow: 0.3s;
+  --duration-slower: 0.5s;
+  
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  
+  /* ==================== Z-index 系统 ==================== */
+  --z-index-dropdown: 1000;
+  --z-index-sticky: 1020;
+  --z-index-fixed: 1030;
+  --z-index-modal-backdrop: 1040;
+  --z-index-modal: 1050;
+  --z-index-popover: 1060;
+  --z-index-tooltip: 1070;
+  
+  /* ==================== 布局系统 ==================== */
+  --header-height: 64px;
+  --sider-width-left: 350px;
+  --sider-width-right: 450px;
+  --sider-width-collapsed: 64px;
+  
+  /* ==================== 组件特定变量 ==================== */
+  
+  /* 按钮 */
+  --button-height-sm: 24px;
+  --button-height-base: 32px;
+  --button-height-lg: 40px;
+  
+  /* 输入框 */
+  --input-height-sm: 24px;
+  --input-height-base: 32px;
+  --input-height-lg: 40px;
+  
+  /* 表格 */
+  --table-header-bg: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  --table-row-hover-bg: #e6f7ff;
+  --table-stripe-bg: #fafafa;
+  
+  /* 卡片 */
+  --card-padding-sm: 12px;
+  --card-padding-base: 16px;
+  --card-padding-lg: 24px;
+}
+
+/* ==================== 暗色主题 ==================== */
+[data-theme='dark'] {
+  /* 主色保持不变 */
+  --color-primary: #1890ff;
+  --color-primary-hover: #40a9ff;
+  --color-primary-active: #096dd9;
+  --color-primary-light: #111d2c;
+  
+  /* 成功色 */
+  --color-success: #52c41a;
+  --color-success-light: #162312;
+  
+  /* 警告色 */
+  --color-warning: #faad14;
+  --color-warning-light: #2b2111;
+  
+  /* 错误色 */
+  --color-error: #f5222d;
+  --color-error-light: #2a1215;
+  
+  /* 信息色 */
+  --color-info: #1890ff;
+  --color-info-light: #111d2c;
+  
+  /* 中性色 - 暗色主题反转 */
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #d9d9d9;
+  --color-text-tertiary: #a6a6a6;
+  --color-text-disabled: #595959;
+  
+  --color-border-base: #434343;
+  --color-border-light: #303030;
+  --color-border-lighter: #262626;
+  
+  --color-bg-base: #1f1f1f;
+  --color-bg-light: #262626;
+  --color-bg-lighter: #2a2a2a;
+  --color-bg-container: #141414;
+  
+  /* 表格 */
+  --table-header-bg: linear-gradient(135deg, #2a2a2a, #1f1f1f);
+  --table-row-hover-bg: #111d2c;
+  --table-stripe-bg: #262626;
+}
+
+/* ==================== 工具类 ==================== */
+
+/* 间距工具类 */
+.p-xs { padding: var(--spacing-xs) !important; }
+.p-sm { padding: var(--spacing-sm) !important; }
+.p-md { padding: var(--spacing-md) !important; }
+.p-base { padding: var(--spacing-base) !important; }
+.p-lg { padding: var(--spacing-lg) !important; }
+.p-xl { padding: var(--spacing-xl) !important; }
+
+.m-xs { margin: var(--spacing-xs) !important; }
+.m-sm { margin: var(--spacing-sm) !important; }
+.m-md { margin: var(--spacing-md) !important; }
+.m-base { margin: var(--spacing-base) !important; }
+.m-lg { margin: var(--spacing-lg) !important; }
+.m-xl { margin: var(--spacing-xl) !important; }
+
+/* 文本工具类 */
+.text-primary { color: var(--color-text-primary) !important; }
+.text-secondary { color: var(--color-text-secondary) !important; }
+.text-tertiary { color: var(--color-text-tertiary) !important; }
+
+/* 背景工具类 */
+.bg-base { background-color: var(--color-bg-base) !important; }
+.bg-light { background-color: var(--color-bg-light) !important; }
+.bg-lighter { background-color: var(--color-bg-lighter) !important; }
+
+/* 圆角工具类 */
+.rounded-sm { border-radius: var(--radius-sm) !important; }
+.rounded-base { border-radius: var(--radius-base) !important; }
+.rounded-md { border-radius: var(--radius-md) !important; }
+.rounded-lg { border-radius: var(--radius-lg) !important; }
+
+/* 阴影工具类 */
+.shadow-sm { box-shadow: var(--shadow-sm) !important; }
+.shadow-base { box-shadow: var(--shadow-base) !important; }
+.shadow-md { box-shadow: var(--shadow-md) !important; }
+.shadow-lg { box-shadow: var(--shadow-lg) !important; }
+

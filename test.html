@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ant Design Vue 测试</title>
+  <link rel="stylesheet" href="./node_modules/ant-design-vue/dist/reset.css">
+  <style>
+    body {
+      padding: 20px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    .test-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <div class="test-container">
+      <h1>Ant Design Vue 测试页面</h1>
+      
+      <div style="margin: 20px 0;">
+        <a-button type="primary">
+          <plus-outlined />
+          主要按钮
+        </a-button>
+        
+        <a-button style="margin-left: 10px;">
+          <setting-outlined />
+          普通按钮
+        </a-button>
+      </div>
+      
+      <a-card title="测试卡片" style="margin: 20px 0;">
+        <p>这是一个测试卡片，用来验证 Ant Design Vue 组件是否正常工作。</p>
+        <a-button type="primary">
+          <download-outlined />
+          下载
+        </a-button>
+      </a-card>
+      
+      <a-alert
+        message="成功提示"
+        description="如果你能看到这个提示，说明 Ant Design Vue 组件正在正常工作。"
+        type="success"
+        show-icon
+        style="margin: 20px 0;"
+      />
+    </div>
+  </div>
+
+  <script type="module">
+    import { createApp } from './node_modules/vue/dist/vue.esm-browser.js'
+    import Antd from './node_modules/ant-design-vue/dist/antd.esm.js'
+    import { PlusOutlined, SettingOutlined, DownloadOutlined } from './node_modules/@ant-design/icons-vue/dist/index.esm.js'
+
+    const app = createApp({
+      components: {
+        PlusOutlined,
+        SettingOutlined, 
+        DownloadOutlined
+      }
+    })
+    
+    app.use(Antd)
+    app.mount('#app')
+  </script>
+</body>
+</html>

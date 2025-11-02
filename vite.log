@@ -1,0 +1,11 @@
+
+> t5qwen-query@0.0.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 178 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.1.187:5173/
+  ➜  Network: http://10.251.1.1:5173/
+  ➜  Network: http://192.168.229.3:5173/
