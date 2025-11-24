@@ -165,6 +165,32 @@ const handleSelectIndicator = (indicator) => {
   }
 }
 
+// 添加重试机制
+const retryRequest = async (query, retries = 3) => {
+  for (let i = 0; i < retries; i++) {
+    try {
+      console.log(`Sending query (attempt ${i + 1}):`, query)
+      
+      const response = await request.post('/api/nl2sql', {
+        query: query.trim(),
+        indicator: selectedIndicator.value
+      })
+      
+      return response
+    } catch (error) {
+      console.error(`Attempt ${i + 1} failed:`, error)
+      
+      // 如果是最后一次尝试，抛出错误
+      if (i === retries - 1) {
+        throw error
+      }
+      
+      // 等待一段时间后重试
+      await new Promise(resolve => setTimeout(resolve, 1000 * (i + 1)))
+    }
+  }
+}
+
 const handleSendQuery = async (query) => {
   if (!query.trim()) {
     message.warning('请输入查询内容')
@@ -182,10 +208,7 @@ const handleSendQuery = async (query) => {
   try {
     console.log('Sending query:', query)
 
-    const response = await request.post('/api/nl2sql', {
-      query: query.trim(),
-      indicator: selectedIndicator.value
-    })
+    const response = await retryRequest(query)
 
     console.log('Query response:', response.data)
 
@@ -242,6 +265,11 @@ const handleSendQuery = async (query) => {
                error.response?.data?.message ||
                error.message ||
                '查询失败，请重试'
+
+    // 如果是500错误，显示更友好的消息
+    if (error.response?.status === 500) {
+      errorMsg = '服务器内部错误，请稍后重试或联系管理员'
+    }
 
     queryResult.value = `查询出错：${errorMsg}`
 
